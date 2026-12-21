@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Triage Assistant</title>
+    <link rel="stylesheet" href="/frontend/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">+</span>
+            <span>MedTriage</span>
+        </div>
+        <span class="header-label">AI Medical Assistant</span>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <span class="tag">MULTILINGUAL TRIAGE SYSTEM</span>
+            <h1>Understand your symptoms.</h1>
+            <p>
+                Describe how you feel. Our system will analyze your
+                symptoms and identify the appropriate level of attention.
+            </p>
+        </section>
+
+        <section class="form-card">
+            <h2>Patient information</h2>
+            <p class="subtitle">
+                Please provide the following information.
+            </p>
+
+            <label for="language">Language</label>
+            <select id="language">
+                <option value="en">English</option>
+                <option value="ru">Русский</option>
+                <option value="hy">Հայերեն</option>
+            </select>
+
+            <label for="age">Patient age</label>
+            <select id="age" class="age-select" required>
+                <option value="" selected disabled>Select age</option>
+            </select>
+
+            <label for="symptoms">Describe your symptoms</label>
+            <textarea
+                id="symptoms"
+                rows="5"
+                placeholder="For example: I have a headache and fever..."
+                required
+            ></textarea>
+
+            <button id="analyzeButton" onclick="analyzeSymptoms()">
+                Analyze symptoms
+            </button>
+
+            <div class="medical-disclaimer">
+                <strong>Medical Disclaimer:</strong>
+                <p>
+                    This system is a demonstration prototype and does not
+                    provide medical diagnoses. It cannot replace professional
+                    medical assessment or healthcare services.
+                </p>
+                <p>
+                    If you experience an emergency, seek immediate medical
+                    assistance.
+                </p>
+            </div>
+        </section>
+
+        <section id="result" class="result-card hidden">
+            <h2>Analysis result</h2>
+
+            <div id="priority"></div>
+            <h3 id="priorityLabel"></h3>
+            <p id="message"></p>
+
+            <div class="result-details">
+                <h3>Recognized symptoms</h3>
+                <ul id="symptomList"></ul>
+            </div>
+
+            <div id="bookingStatus"></div>
+            <div id="alertStatus"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            MedTriage — Multilingual Automated Medical Triage Classifier
+        </p>
+    </footer>
+
+    <script src="/frontend/script.js"></script>
+
+</body>
+</html>

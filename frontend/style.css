@@ -1,0 +1,306 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f3f6fb;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* Header */
+
+.header {
+    min-height: 72px;
+    padding: 0 8%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5eaf1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
+    font-weight: 700;
+    color: #123b68;
+}
+
+.logo-icon {
+    width: 34px;
+    height: 34px;
+    background: #1769aa;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.header-label {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Main container */
+
+.container {
+    width: min(760px, 92%);
+    margin: 55px auto;
+}
+
+/* Introduction */
+
+.intro {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.tag {
+    display: inline-block;
+    color: #1769aa;
+    background: #e3f1fc;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 17px;
+}
+
+.intro h1 {
+    font-size: 38px;
+    color: #123b68;
+    margin-bottom: 13px;
+}
+
+.intro p {
+    color: #64748b;
+    line-height: 1.7;
+    max-width: 560px;
+    margin: auto;
+}
+
+/* Cards */
+
+.form-card,
+.result-card {
+    background: white;
+    border: 1px solid #e5eaf1;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(30, 60, 90, 0.06);
+}
+
+.form-card h2,
+.result-card h2 {
+    color: #123b68;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Form elements */
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 19px 0 8px;
+}
+
+select,
+input,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d6deea;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 14px;
+    color: #1e293b;
+    background: white;
+    outline: none;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+    border-color: #2684c7;
+    box-shadow: 0 0 0 3px rgba(38, 132, 199, 0.12);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Analyze button */
+
+button {
+    width: 100%;
+    margin-top: 23px;
+    padding: 15px;
+    background: #1769aa;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+button:hover {
+    background: #105487;
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* Medical disclaimer */
+
+.medical-disclaimer {
+    margin-top: 20px;
+    padding: 16px;
+    background: #fff3cd;
+    border-left: 4px solid #e0a800;
+    border-radius: 8px;
+    color: #664d03;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.medical-disclaimer strong {
+    font-size: 14px;
+}
+
+.medical-disclaimer p {
+    margin-top: 8px;
+}
+
+/* Result section */
+
+.result-card {
+    margin-top: 25px;
+}
+
+.result-card h3 {
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.result-card p {
+    line-height: 1.6;
+    color: #475569;
+}
+
+.result-details {
+    margin-top: 20px;
+    padding: 17px;
+    background: #f5f8fc;
+    border-radius: 10px;
+}
+
+.result-details ul {
+    padding-left: 20px;
+    color: #475569;
+    line-height: 1.8;
+}
+
+/* Priority badges */
+
+.priority-badge {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: 800;
+    margin-top: 15px;
+}
+
+.priority-P1 {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.priority-P2 {
+    background: #ffedd5;
+    color: #c2410c;
+}
+
+.priority-P3 {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.priority-UNASSESSED {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+/* Hidden elements */
+
+.hidden {
+    display: none;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    .header {
+        padding: 0 5%;
+    }
+
+    .header-label {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .intro h1 {
+        font-size: 29px;
+    }
+
+    .container {
+        margin: 35px auto;
+    }
+
+    .form-card,
+    .result-card {
+        padding: 21px;
+    }
+
+    .medical-disclaimer {
+        font-size: 12px;
+    }
+}
